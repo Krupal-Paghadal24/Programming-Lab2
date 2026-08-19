@@ -11,6 +11,6 @@ void Student::setData(string n, int a)
 
 void Student::display()
 {
-    cout << "Name: " << name << endl;
-    cout << "Age: " << age << endl;
+    cout << "Student Name: " << name << endl;
+    cout << "Student Age: " << age << endl;
 }
